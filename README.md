@@ -25,9 +25,10 @@ Example of output
 
 
 Enter customer ID: 101
-
 {
 
+
+{
     "customer_id": 101,
     "name": "James",
     "balance": 1200,
@@ -36,4 +37,6 @@ Enter customer ID: 101
     "transaction_count": 3
 }
 
+
+}
 
