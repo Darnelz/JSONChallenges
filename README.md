@@ -1,6 +1,8 @@
 ## JSON Challenge 1:
 
-###SelectAUserForTransactions
+### SelectAUserForTransactions
+
+
 What is it?
 Json transaction data that computes the total balance/deposited/withdrawn and total transaction count.
 
