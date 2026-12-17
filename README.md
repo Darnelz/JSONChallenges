@@ -21,13 +21,9 @@ How to run it?
 You will be provided the text "Enter customer ID:" which you would then type down the ID of the chosen customer. The result would showcase the details of their payment history.
 
 
-Example of output
-
-
+### Example of output:
+```
 Enter customer ID: 101
-{
-
-
 {
     "customer_id": 101,
     "name": "James",
@@ -37,6 +33,8 @@ Enter customer ID: 101
     "transaction_count": 3
 }
 
+```
 
-}
+
+
 
