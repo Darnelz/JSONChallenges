@@ -15,10 +15,23 @@ What it is?
 
 - Replays transactions and calculates it back to JSON
 
-Provided was JSON data and the goal was to transalate that data into python so I could calculate the transactions, giving out the name, balance, total withdrawn and deposited and the amount of transactions
 
-What it is — one line. "Loads a JSON transaction file and computes running balances per customer."
-What it does — three or four bullets: reads the JSON, takes a customer ID from input, replays their transactions, writes the result back out as JSON.
-How to run it — the actual command, so someone can try it.
-Sample output — paste what it prints. This is the bit people actually read.
-What you found hard — two lines. That's what makes it yours instead of a tutorial copy.
+How to run it?
+
+You will be provided the text "Enter customer ID:" which you would then type down the ID of the chosen customer. The result would showcase the details of their payment history.
+
+
+Example of output
+
+
+Enter customer ID: 101
+{
+    "customer_id": 101,
+    "name": "James",
+    "balance": 1200,
+    "total_deposited": 350,
+    "total_withdrawed": 100,
+    "transaction_count": 3
+}
+
+
