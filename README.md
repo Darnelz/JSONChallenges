@@ -1,4 +1,6 @@
-#JSON Challenge 1:
+## JSON Challenge 1:
+
+
 What it is — one line. "Loads a JSON transaction file and computes running balances per customer."
 What it does — three or four bullets: reads the JSON, takes a customer ID from input, replays their transactions, writes the result back out as JSON.
 How to run it — the actual command, so someone can try it.
