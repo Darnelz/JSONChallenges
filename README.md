@@ -4,9 +4,11 @@
 
 
 What is it?
+
 Json transaction data that computes the total balance/deposited/withdrawn and total transaction count.
 
-What it is?
+What does it do?
+
 - Loads Json Data
 
 - Calculates all transactional data
@@ -42,9 +44,11 @@ Enter customer ID: 101
 
 
 What is it?
+
 Just like Challenge one but computes all transactions from all account also adding Total successful/rejected transfers and duplicates across all accounts.
 
-What it is?
+What does it do?
+
 - Reads all transactional data
 
 - Calculates all transactional data
